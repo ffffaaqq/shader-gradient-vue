@@ -1,20 +1,20 @@
 {
-  "name": "vue-shader-gradient",
+  "name": "shader-gradient-vue",
   "version": "1.0.0",
   "description": "ShaderGradient wrapper for Vue 3",
   "author": "ffffaaqq",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ffffaaqq/vue-shader-gradient"
+    "url": "https://github.com/ffffaaqq/shader-gradient-vue"
   },
   "type": "module",
-  "main": "./dist/vue-shader-gradient.umd.cjs",
-  "module": "./dist/vue-shader-gradient.js",
+  "main": "./dist/shader-gradient-vue.umd.cjs",
+  "module": "./dist/shader-gradient-vue.js",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
-      "import": "./dist/vue-shader-gradient.js",
-      "require": "./dist/vue-shader-gradient.umd.cjs",
+      "import": "./dist/shader-gradient-vue.js",
+      "require": "./dist/shader-gradient-vue.umd.cjs",
       "types": "./dist/index.d.ts"
     }
   },

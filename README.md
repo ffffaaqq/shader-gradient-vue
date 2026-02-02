@@ -1,4 +1,4 @@
-# vue-shader-gradient
+# shader-gradient-vue
 
 Vue 3 wrapper for [ShaderGradient](https://github.com/ruucm/shadergradient).
 
@@ -7,14 +7,14 @@ Vue 3 wrapper for [ShaderGradient](https://github.com/ruucm/shadergradient).
 ## Install
 
 ```bash
-npm i vue-shader-gradient
+npm i shader-gradient-vue
 ```
 
 ## Usage
 
 ```vue
 <script setup>
-import { ShaderGradient } from 'vue-shader-gradient'
+import { ShaderGradient } from 'shader-gradient-vue'
 </script>
 
 <template>
@@ -46,6 +46,10 @@ All props from [@shadergradient/react](https://github.com/ruucm/shadergradient) 
 | `envPreset` | `'city' \| 'dawn' \| 'lobby'` | Environment |
 
 [Full props list](https://github.com/ruucm/shadergradient)
+
+## Bundle size
+
+~250kb gzip (three.js + react + veaury). Consider this for performance-critical apps.
 
 ## License
 

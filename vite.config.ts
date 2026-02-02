@@ -16,8 +16,8 @@ export default defineConfig({
   build: {
     lib: {
       entry: resolve(__dirname, 'src/index.ts'),
-      name: 'VueShaderGradient',
-      fileName: 'vue-shader-gradient',
+      name: 'ShaderGradientVue',
+      fileName: 'shader-gradient-vue',
     },
     rollupOptions: {
       external: ['vue'],
